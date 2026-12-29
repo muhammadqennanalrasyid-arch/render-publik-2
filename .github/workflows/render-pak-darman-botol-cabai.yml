@@ -64,7 +64,7 @@ jobs:
                  --notes "Scene slim_desa_darman.blend + chunk render + video tanpa audio."
       - name: Pastikan scene ada di release
         run: |
-          assets=$(gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json assets --jq '.assets[].name')
+          assets=$(gh release view "$TAG" --repo "adekharianto90-cell/render-publik" --json assets --jq '.assets[].name')
           for f in slim_desa_darman.blend; do
             echo "$assets" | grep -qx "$f" \
               || { echo "$f belum diunggah ke release $TAG"; exit 1; }
@@ -110,7 +110,7 @@ jobs:
       - name: Unduh scene dari release
         if: steps.cek.outputs.ada == 'false'
         run: |
-          gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --pattern 'slim_desa_darman.blend' --dir "$RUNNER_TEMP"
+          gh release download "$TAG" --repo "adekharianto90-cell/render-publik" --pattern 'slim_desa_darman.blend' --dir "$RUNNER_TEMP"
           echo "ff8c1e32cf854b031031746125cfef25  $RUNNER_TEMP/slim_desa_darman.blend" | md5sum -c -
       - name: Render chunk (restart Blender tiap 25 frame, anti OOM)
         if: steps.cek.outputs.ada == 'false'
