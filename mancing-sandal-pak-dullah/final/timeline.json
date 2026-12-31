@@ -1,0 +1,1764 @@
+{
+ "total_duration": 105.506,
+ "sample_rate": 48000,
+ "loudness_target_lufs": -14,
+ "measured_input_i": "-13.66",
+ "gain_db": -0.34,
+ "voices": {
+  "Bu Lastri": {
+   "desc": "wanita ibu-ibu nyaring ramah (warm)",
+   "model": "gemini-2.5-flash-preview-tts",
+   "voice": "Sulafat"
+  },
+  "Narator": {
+   "desc": "Bodi ekspresif",
+   "model": "gemini-3.8-flash-tts",
+   "voice": "Bodi"
+  },
+  "Pak Dullah": {
+   "desc": "pria tua hangat serak ringan (gravelly)",
+   "model": "gemini-2.5-flash-preview-tts",
+   "voice": "Algenib"
+  },
+  "Pak RT": {
+   "desc": "pria tegas berwibawa (firm)",
+   "model": "gemini-2.5-flash-preview-tts",
+   "voice": "Orus"
+  },
+  "Rian": {
+   "desc": "anak laki ceria (upbeat (tanpa pitch-shift, kejelasan kata)",
+   "model": "gemini-2.5-flash-preview-tts",
+   "voice": "Puck"
+  },
+  "Sari": {
+   "desc": "anak perempuan ceria (youthful (tanpa pitch-shift, kejelasan kata)",
+   "model": "gemini-2.5-flash-preview-tts",
+   "voice": "Leda"
+  }
+ },
+ "shots": [
+  {
+   "shot": 1,
+   "start": 0.0,
+   "end": 3.9,
+   "duration": 3.9,
+   "speaker": "Narator",
+   "text": "Pak Dullah mancing ikan... yang naik malah sandal!",
+   "emotion": "kaget-komedi",
+   "voice_start": 0.28,
+   "voice_end": 3.133,
+   "sfx": [
+    "pluk",
+    "drip"
+   ],
+   "words": [
+    {
+     "word": "Pak",
+     "start": 0.28,
+     "end": 0.38
+    },
+    {
+     "word": "Dullah",
+     "start": 0.38,
+     "end": 0.8
+    },
+    {
+     "word": "mancing",
+     "start": 0.8,
+     "end": 1.16
+    },
+    {
+     "word": "ikan",
+     "start": 1.16,
+     "end": 1.72
+    },
+    {
+     "word": "yang",
+     "start": 1.92,
+     "end": 2.02
+    },
+    {
+     "word": "naik",
+     "start": 2.02,
+     "end": 2.32
+    },
+    {
+     "word": "malah",
+     "start": 2.32,
+     "end": 2.48
+    },
+    {
+     "word": "sandal!",
+     "start": 2.48,
+     "end": 3.04
+    }
+   ]
+  },
+  {
+   "shot": 2,
+   "start": 3.9,
+   "end": 5.4,
+   "duration": 1.5,
+   "speaker": "Pak Dullah",
+   "text": "Loh... sandal?",
+   "emotion": "melongo",
+   "voice_start": 4.18,
+   "voice_end": 5.067,
+   "sfx": [
+    "drip"
+   ],
+   "words": [
+    {
+     "word": "Loh",
+     "start": 4.18,
+     "end": 4.44
+    },
+    {
+     "word": "sandal?",
+     "start": 4.62,
+     "end": 4.98
+    }
+   ]
+  },
+  {
+   "shot": 3,
+   "start": 5.4,
+   "end": 7.73,
+   "duration": 2.33,
+   "speaker": "Narator",
+   "text": "Pagi itu, di sungai desa...",
+   "emotion": "hangat",
+   "voice_start": 5.68,
+   "voice_end": 7.59,
+   "sfx": [
+    "ambience",
+    "burung"
+   ],
+   "words": [
+    {
+     "word": "Pagi",
+     "start": 5.68,
+     "end": 6.0
+    },
+    {
+     "word": "itu,",
+     "start": 6.0,
+     "end": 6.26
+    },
+    {
+     "word": "di",
+     "start": 6.26,
+     "end": 6.7
+    },
+    {
+     "word": "sungai",
+     "start": 6.7,
+     "end": 7.1
+    },
+    {
+     "word": "desa",
+     "start": 7.1,
+     "end": 7.5
+    }
+   ]
+  },
+  {
+   "shot": 4,
+   "start": 7.73,
+   "end": 9.73,
+   "duration": 2.0,
+   "speaker": "Rian",
+   "text": "Pak Dullah! Dapat apa?",
+   "emotion": "semangat",
+   "voice_start": 8.01,
+   "voice_end": 9.573,
+   "sfx": [
+    "langkah",
+    "tawa_jauh"
+   ],
+   "words": [
+    {
+     "word": "Pak",
+     "start": 8.01,
+     "end": 8.286
+    },
+    {
+     "word": "Dullah!",
+     "start": 8.286,
+     "end": 8.837
+    },
+    {
+     "word": "Dapat",
+     "start": 8.837,
+     "end": 9.297
+    },
+    {
+     "word": "apa?",
+     "start": 9.297,
+     "end": 9.573
+    }
+   ]
+  },
+  {
+   "shot": 5,
+   "start": 9.73,
+   "end": 11.33,
+   "duration": 1.6,
+   "speaker": "Sari",
+   "text": "Lempar lagi, Pak!",
+   "emotion": "menyemangati",
+   "voice_start": 10.01,
+   "voice_end": 10.85,
+   "sfx": [
+    "whoosh_joran"
+   ],
+   "words": [
+    {
+     "word": "Lempar",
+     "start": 10.01,
+     "end": 10.397
+    },
+    {
+     "word": "lagi,",
+     "start": 10.397,
+     "end": 10.656
+    },
+    {
+     "word": "Pak!",
+     "start": 10.656,
+     "end": 10.85
+    }
+   ]
+  },
+  {
+   "shot": 6,
+   "start": 11.33,
+   "end": 13.53,
+   "duration": 2.2,
+   "speaker": "Narator",
+   "text": "Pelampungnya mulai bergoyang...",
+   "emotion": "penasaran",
+   "voice_start": 11.61,
+   "voice_end": 12.8,
+   "sfx": [
+    "plip"
+   ],
+   "words": [
+    {
+     "word": "Pelampungnya",
+     "start": 11.61,
+     "end": 12.07
+    },
+    {
+     "word": "mulai",
+     "start": 12.07,
+     "end": 12.31
+    },
+    {
+     "word": "bergoyang",
+     "start": 12.31,
+     "end": 12.73
+    }
+   ]
+  },
+  {
+   "shot": 7,
+   "start": 13.53,
+   "end": 15.224,
+   "duration": 1.694,
+   "speaker": "Pak Dullah",
+   "text": "Nah! Kena ini!",
+   "emotion": "semangat",
+   "voice_start": 13.81,
+   "voice_end": 15.084,
+   "sfx": [
+    "reel",
+    "senar"
+   ],
+   "words": [
+    {
+     "word": "Nah!",
+     "start": 13.81,
+     "end": 14.13
+    },
+    {
+     "word": "Kena",
+     "start": 14.43,
+     "end": 14.69
+    },
+    {
+     "word": "ini!",
+     "start": 14.69,
+     "end": 14.83
+    }
+   ]
+  },
+  {
+   "shot": 8,
+   "start": 15.224,
+   "end": 17.657,
+   "duration": 2.433,
+   "speaker": "Narator",
+   "text": "Ternyata... sandal sebelahnya!",
+   "emotion": "tak percaya",
+   "voice_start": 15.504,
+   "voice_end": 17.517,
+   "sfx": [
+    "ciprat",
+    "drip"
+   ],
+   "words": [
+    {
+     "word": "Ternyata",
+     "start": 15.504,
+     "end": 16.084
+    },
+    {
+     "word": "sandal",
+     "start": 16.084,
+     "end": 16.664
+    },
+    {
+     "word": "sebelahnya!",
+     "start": 16.664,
+     "end": 17.344
+    }
+   ]
+  },
+  {
+   "shot": 9,
+   "start": 17.657,
+   "end": 20.084,
+   "duration": 2.427,
+   "speaker": "Rian+Sari",
+   "text": "Ha ha ha! Lucu sekali!",
+   "emotion": "tertawa",
+   "voice_start": 17.937,
+   "voice_end": 19.944,
+   "sfx": [
+    "tawa_anak"
+   ],
+   "words": [
+    {
+     "word": "Ha",
+     "start": 17.937,
+     "end": 18.188
+    },
+    {
+     "word": "ha",
+     "start": 18.188,
+     "end": 18.438
+    },
+    {
+     "word": "ha!",
+     "start": 18.438,
+     "end": 18.689
+    },
+    {
+     "word": "Lucu",
+     "start": 18.689,
+     "end": 19.192
+    },
+    {
+     "word": "sekali!",
+     "start": 19.192,
+     "end": 19.944
+    }
+   ]
+  },
+  {
+   "shot": 10,
+   "start": 20.084,
+   "end": 22.208,
+   "duration": 2.124,
+   "speaker": "Bu Lastri",
+   "text": "Wah, jadi sepasang, Pak!",
+   "emotion": "nyeletuk geli",
+   "voice_start": 20.364,
+   "voice_end": 22.068,
+   "sfx": [
+    "keranjang"
+   ],
+   "words": [
+    {
+     "word": "Wah,",
+     "start": 20.364,
+     "end": 20.644
+    },
+    {
+     "word": "jadi",
+     "start": 20.904,
+     "end": 21.124
+    },
+    {
+     "word": "sepasang,",
+     "start": 21.124,
+     "end": 21.724
+    },
+    {
+     "word": "Pak!",
+     "start": 21.724,
+     "end": 21.884
+    }
+   ]
+  },
+  {
+   "shot": 11,
+   "start": 22.208,
+   "end": 24.008,
+   "duration": 1.8,
+   "speaker": "Pak Dullah",
+   "text": "Kok bisa, ya?",
+   "emotion": "heran",
+   "voice_start": 22.488,
+   "voice_end": 23.28,
+   "sfx": [],
+   "words": [
+    {
+     "word": "Kok",
+     "start": 22.488,
+     "end": 22.752
+    },
+    {
+     "word": "bisa,",
+     "start": 22.752,
+     "end": 23.104
+    },
+    {
+     "word": "ya?",
+     "start": 23.104,
+     "end": 23.28
+    }
+   ]
+  },
+  {
+   "shot": 12,
+   "start": 24.008,
+   "end": 26.228,
+   "duration": 2.22,
+   "speaker": "Narator",
+   "text": "Belum menyerah, lempar yang ketiga!",
+   "emotion": "semangat",
+   "voice_start": 24.288,
+   "voice_end": 26.088,
+   "sfx": [
+    "whoosh_joran"
+   ],
+   "words": [
+    {
+     "word": "Belum",
+     "start": 24.288,
+     "end": 24.488
+    },
+    {
+     "word": "menyerah,",
+     "start": 24.488,
+     "end": 25.048
+    },
+    {
+     "word": "lempar",
+     "start": 25.208,
+     "end": 25.588
+    },
+    {
+     "word": "yang",
+     "start": 25.588,
+     "end": 25.688
+    },
+    {
+     "word": "ketiga!",
+     "start": 25.688,
+     "end": 25.948
+    }
+   ]
+  },
+  {
+   "shot": 13,
+   "start": 26.228,
+   "end": 27.828,
+   "duration": 1.6,
+   "speaker": "Sari",
+   "text": "Tenggelam!",
+   "emotion": "kaget",
+   "voice_start": 26.508,
+   "voice_end": 27.345,
+   "sfx": [
+    "plup"
+   ],
+   "words": [
+    {
+     "word": "Tenggelam!",
+     "start": 26.508,
+     "end": 27.345
+    }
+   ]
+  },
+  {
+   "shot": 14,
+   "start": 27.828,
+   "end": 30.328,
+   "duration": 2.5,
+   "speaker": "Narator",
+   "text": "Yang naik... sandal anak kecil!",
+   "emotion": "heran geli",
+   "voice_start": 28.108,
+   "voice_end": 30.188,
+   "sfx": [
+    "ciprat",
+    "drip"
+   ],
+   "words": [
+    {
+     "word": "Yang",
+     "start": 28.108,
+     "end": 28.268
+    },
+    {
+     "word": "naik",
+     "start": 28.268,
+     "end": 28.768
+    },
+    {
+     "word": "sandal",
+     "start": 28.768,
+     "end": 29.308
+    },
+    {
+     "word": "anak",
+     "start": 29.308,
+     "end": 29.468
+    },
+    {
+     "word": "kecil!",
+     "start": 29.468,
+     "end": 30.008
+    }
+   ]
+  },
+  {
+   "shot": 15,
+   "start": 30.328,
+   "end": 31.867,
+   "duration": 1.539,
+   "speaker": "Pak Dullah",
+   "text": "Isinya sandal semua?",
+   "emotion": "heran",
+   "voice_start": 30.608,
+   "voice_end": 31.727,
+   "sfx": [
+    "drip"
+   ],
+   "words": [
+    {
+     "word": "Isinya",
+     "start": 30.608,
+     "end": 30.968
+    },
+    {
+     "word": "sandal",
+     "start": 30.968,
+     "end": 31.288
+    },
+    {
+     "word": "semua?",
+     "start": 31.288,
+     "end": 31.628
+    }
+   ]
+  },
+  {
+   "shot": 16,
+   "start": 31.867,
+   "end": 34.267,
+   "duration": 2.4,
+   "speaker": "Rian",
+   "text": "Pak, lihat di akar pohon itu!",
+   "emotion": "menemukan",
+   "voice_start": 32.147,
+   "voice_end": 33.649,
+   "sfx": [],
+   "words": [
+    {
+     "word": "Pak,",
+     "start": 32.147,
+     "end": 32.353
+    },
+    {
+     "word": "lihat",
+     "start": 32.353,
+     "end": 32.692
+    },
+    {
+     "word": "di",
+     "start": 32.692,
+     "end": 32.83
+    },
+    {
+     "word": "akar",
+     "start": 32.83,
+     "end": 33.104
+    },
+    {
+     "word": "pohon",
+     "start": 33.104,
+     "end": 33.443
+    },
+    {
+     "word": "itu!",
+     "start": 33.443,
+     "end": 33.649
+    }
+   ]
+  },
+  {
+   "shot": 17,
+   "start": 34.267,
+   "end": 37.293,
+   "duration": 3.026,
+   "speaker": "Narator",
+   "text": "Di bawah air, sandal bertumpuk di akar.",
+   "emotion": "reveal pelan",
+   "voice_start": 34.547,
+   "voice_end": 37.153,
+   "sfx": [
+    "bawah_air"
+   ],
+   "words": [
+    {
+     "word": "Di",
+     "start": 34.547,
+     "end": 34.667
+    },
+    {
+     "word": "bawah",
+     "start": 34.667,
+     "end": 34.967
+    },
+    {
+     "word": "air,",
+     "start": 34.967,
+     "end": 35.227
+    },
+    {
+     "word": "sandal",
+     "start": 35.227,
+     "end": 35.987
+    },
+    {
+     "word": "bertumpuk",
+     "start": 35.987,
+     "end": 36.587
+    },
+    {
+     "word": "di",
+     "start": 36.587,
+     "end": 36.727
+    },
+    {
+     "word": "akar.",
+     "start": 36.727,
+     "end": 37.127
+    }
+   ]
+  },
+  {
+   "shot": 18,
+   "start": 37.293,
+   "end": 39.822,
+   "duration": 2.529,
+   "speaker": "Narator",
+   "text": "Ikan berkumpul, tapi tak bisa mendekat.",
+   "emotion": "prihatin",
+   "voice_start": 37.573,
+   "voice_end": 39.682,
+   "sfx": [
+    "bawah_air"
+   ],
+   "words": [
+    {
+     "word": "Ikan",
+     "start": 37.573,
+     "end": 37.893
+    },
+    {
+     "word": "berkumpul,",
+     "start": 37.893,
+     "end": 38.473
+    },
+    {
+     "word": "tapi",
+     "start": 38.473,
+     "end": 38.773
+    },
+    {
+     "word": "tak",
+     "start": 38.773,
+     "end": 38.953
+    },
+    {
+     "word": "bisa",
+     "start": 38.953,
+     "end": 39.253
+    },
+    {
+     "word": "mendekat.",
+     "start": 39.253,
+     "end": 39.653
+    }
+   ]
+  },
+  {
+   "shot": 19,
+   "start": 39.822,
+   "end": 41.703,
+   "duration": 1.881,
+   "speaker": "Sari",
+   "text": "Sungainya penuh sandal, Pak!",
+   "emotion": "prihatin",
+   "voice_start": 40.102,
+   "voice_end": 41.563,
+   "sfx": [],
+   "words": [
+    {
+     "word": "Sungainya",
+     "start": 40.102,
+     "end": 40.674
+    },
+    {
+     "word": "penuh",
+     "start": 40.674,
+     "end": 40.991
+    },
+    {
+     "word": "sandal,",
+     "start": 40.991,
+     "end": 41.372
+    },
+    {
+     "word": "Pak!",
+     "start": 41.372,
+     "end": 41.563
+    }
+   ]
+  },
+  {
+   "shot": 20,
+   "start": 41.703,
+   "end": 43.979,
+   "duration": 2.276,
+   "speaker": "Pak RT",
+   "text": "Wah, pantas ikannya menjauh.",
+   "emotion": "prihatin tegas",
+   "voice_start": 41.983,
+   "voice_end": 43.839,
+   "sfx": [
+    "langkah"
+   ],
+   "words": [
+    {
+     "word": "Wah,",
+     "start": 41.983,
+     "end": 42.183
+    },
+    {
+     "word": "pantas",
+     "start": 42.483,
+     "end": 42.963
+    },
+    {
+     "word": "ikannya",
+     "start": 42.963,
+     "end": 43.223
+    },
+    {
+     "word": "menjauh.",
+     "start": 43.223,
+     "end": 43.803
+    }
+   ]
+  },
+  {
+   "shot": 21,
+   "start": 43.979,
+   "end": 46.379,
+   "duration": 2.4,
+   "speaker": "Pak RT",
+   "text": "Ayo, kita bersihkan sama-sama!",
+   "emotion": "mengajak",
+   "voice_start": 44.259,
+   "voice_end": 46.2,
+   "sfx": [],
+   "words": [
+    {
+     "word": "Ayo,",
+     "start": 44.259,
+     "end": 44.502
+    },
+    {
+     "word": "kita",
+     "start": 44.502,
+     "end": 44.825
+    },
+    {
+     "word": "bersihkan",
+     "start": 44.825,
+     "end": 45.553
+    },
+    {
+     "word": "sama-sama!",
+     "start": 45.553,
+     "end": 46.2
+    }
+   ]
+  },
+  {
+   "shot": 22,
+   "start": 46.379,
+   "end": 48.379,
+   "duration": 2.0,
+   "speaker": "Pak Dullah",
+   "text": "Siap, Pak RT!",
+   "emotion": "siap",
+   "voice_start": 46.659,
+   "voice_end": 47.556,
+   "sfx": [
+    "ciprat_kecil"
+   ],
+   "words": [
+    {
+     "word": "Siap,",
+     "start": 46.659,
+     "end": 47.058
+    },
+    {
+     "word": "Pak",
+     "start": 47.058,
+     "end": 47.357
+    },
+    {
+     "word": "RT!",
+     "start": 47.357,
+     "end": 47.556
+    }
+   ]
+  },
+  {
+   "shot": 23,
+   "start": 48.379,
+   "end": 50.138,
+   "duration": 1.759,
+   "speaker": "Narator",
+   "text": "Satu per satu diangkat.",
+   "emotion": "mengalir",
+   "voice_start": 48.659,
+   "voice_end": 49.998,
+   "sfx": [
+    "ciprat"
+   ],
+   "words": [
+    {
+     "word": "Satu",
+     "start": 48.659,
+     "end": 48.941
+    },
+    {
+     "word": "per",
+     "start": 48.941,
+     "end": 49.152
+    },
+    {
+     "word": "satu",
+     "start": 49.152,
+     "end": 49.434
+    },
+    {
+     "word": "diangkat.",
+     "start": 49.434,
+     "end": 49.998
+    }
+   ]
+  },
+  {
+   "shot": 24,
+   "start": 50.138,
+   "end": 52.138,
+   "duration": 2.0,
+   "speaker": "Rian",
+   "text": "Sini, biar aku bawa!",
+   "emotion": "semangat",
+   "voice_start": 50.418,
+   "voice_end": 51.706,
+   "sfx": [
+    "keranjang",
+    "langkah"
+   ],
+   "words": [
+    {
+     "word": "Sini,",
+     "start": 50.418,
+     "end": 50.761
+    },
+    {
+     "word": "biar",
+     "start": 50.761,
+     "end": 51.105
+    },
+    {
+     "word": "aku",
+     "start": 51.105,
+     "end": 51.363
+    },
+    {
+     "word": "bawa!",
+     "start": 51.363,
+     "end": 51.706
+    }
+   ]
+  },
+  {
+   "shot": 25,
+   "start": 52.138,
+   "end": 55.475,
+   "duration": 3.337,
+   "speaker": "Bu Lastri",
+   "text": "Satu, dua, tiga... banyak sekali!",
+   "emotion": "menghitung kaget",
+   "voice_start": 52.418,
+   "voice_end": 55.335,
+   "sfx": [
+    "keranjang"
+   ],
+   "words": [
+    {
+     "word": "Satu,",
+     "start": 52.418,
+     "end": 53.118
+    },
+    {
+     "word": "dua,",
+     "start": 53.118,
+     "end": 53.458
+    },
+    {
+     "word": "tiga",
+     "start": 53.738,
+     "end": 54.138
+    },
+    {
+     "word": "banyak",
+     "start": 54.438,
+     "end": 54.818
+    },
+    {
+     "word": "sekali!",
+     "start": 54.818,
+     "end": 55.038
+    }
+   ]
+  },
+  {
+   "shot": 26,
+   "start": 55.475,
+   "end": 58.111,
+   "duration": 2.636,
+   "speaker": "Narator",
+   "text": "Keranjangnya sampai penuh warna-warni.",
+   "emotion": "geli",
+   "voice_start": 55.755,
+   "voice_end": 57.971,
+   "sfx": [
+    "keranjang"
+   ],
+   "words": [
+    {
+     "word": "Keranjangnya",
+     "start": 55.755,
+     "end": 56.561
+    },
+    {
+     "word": "sampai",
+     "start": 56.561,
+     "end": 56.964
+    },
+    {
+     "word": "penuh",
+     "start": 56.964,
+     "end": 57.299
+    },
+    {
+     "word": "warna-warni.",
+     "start": 57.299,
+     "end": 57.971
+    }
+   ]
+  },
+  {
+   "shot": 27,
+   "start": 58.111,
+   "end": 59.826,
+   "duration": 1.715,
+   "speaker": "Pak Dullah",
+   "text": "Huh... akhirnya bersih.",
+   "emotion": "lega",
+   "voice_start": 58.391,
+   "voice_end": 59.686,
+   "sfx": [],
+   "words": [
+    {
+     "word": "Huh",
+     "start": 58.391,
+     "end": 58.591
+    },
+    {
+     "word": "akhirnya",
+     "start": 58.851,
+     "end": 59.191
+    },
+    {
+     "word": "bersih.",
+     "start": 59.191,
+     "end": 59.551
+    }
+   ]
+  },
+  {
+   "shot": 28,
+   "start": 59.826,
+   "end": 62.396,
+   "duration": 2.57,
+   "speaker": "Narator",
+   "text": "Akarnya bersih, ikan-ikan kembali lagi.",
+   "emotion": "lega hangat",
+   "voice_start": 60.106,
+   "voice_end": 62.256,
+   "sfx": [
+    "bawah_air"
+   ],
+   "words": [
+    {
+     "word": "Akarnya",
+     "start": 60.106,
+     "end": 60.576
+    },
+    {
+     "word": "bersih,",
+     "start": 60.576,
+     "end": 60.979
+    },
+    {
+     "word": "ikan-ikan",
+     "start": 60.979,
+     "end": 61.517
+    },
+    {
+     "word": "kembali",
+     "start": 61.517,
+     "end": 61.987
+    },
+    {
+     "word": "lagi.",
+     "start": 61.987,
+     "end": 62.256
+    }
+   ]
+  },
+  {
+   "shot": 29,
+   "start": 62.396,
+   "end": 64.751,
+   "duration": 2.355,
+   "speaker": "Narator",
+   "text": "Sekarang, lempar umpannya sekali lagi.",
+   "emotion": "harap",
+   "voice_start": 62.676,
+   "voice_end": 64.611,
+   "sfx": [
+    "whoosh_joran",
+    "pluk"
+   ],
+   "words": [
+    {
+     "word": "Sekarang,",
+     "start": 62.676,
+     "end": 63.176
+    },
+    {
+     "word": "lempar",
+     "start": 63.336,
+     "end": 63.676
+    },
+    {
+     "word": "umpannya",
+     "start": 63.676,
+     "end": 64.036
+    },
+    {
+     "word": "sekali",
+     "start": 64.036,
+     "end": 64.236
+    },
+    {
+     "word": "lagi.",
+     "start": 64.236,
+     "end": 64.496
+    }
+   ]
+  },
+  {
+   "shot": 30,
+   "start": 64.751,
+   "end": 66.351,
+   "duration": 1.6,
+   "speaker": "Sari",
+   "text": "Sstt... diam dulu...",
+   "emotion": "berbisik menahan napas",
+   "voice_start": 65.031,
+   "voice_end": 65.897,
+   "sfx": [
+    "hening"
+   ],
+   "words": [
+    {
+     "word": "Sstt",
+     "start": 65.031,
+     "end": 65.32
+    },
+    {
+     "word": "diam",
+     "start": 65.32,
+     "end": 65.608
+    },
+    {
+     "word": "dulu",
+     "start": 65.608,
+     "end": 65.897
+    }
+   ]
+  },
+  {
+   "shot": 31,
+   "start": 66.351,
+   "end": 67.751,
+   "duration": 1.4,
+   "speaker": "Rian",
+   "text": "Disambar!",
+   "emotion": "kaget senang",
+   "voice_start": 66.631,
+   "voice_end": 67.481,
+   "sfx": [
+    "plup_keras"
+   ],
+   "words": [
+    {
+     "word": "Disambar!",
+     "start": 66.631,
+     "end": 67.481
+    }
+   ]
+  },
+  {
+   "shot": 32,
+   "start": 67.751,
+   "end": 69.951,
+   "duration": 2.2,
+   "speaker": "Pak Dullah",
+   "text": "Berat! Ini pasti besar!",
+   "emotion": "berjuang semangat",
+   "voice_start": 68.031,
+   "voice_end": 69.717,
+   "sfx": [
+    "reel",
+    "senar"
+   ],
+   "words": [
+    {
+     "word": "Berat!",
+     "start": 68.031,
+     "end": 68.571
+    },
+    {
+     "word": "Ini",
+     "start": 68.571,
+     "end": 68.851
+    },
+    {
+     "word": "pasti",
+     "start": 68.851,
+     "end": 69.111
+    },
+    {
+     "word": "besar!",
+     "start": 69.111,
+     "end": 69.471
+    }
+   ]
+  },
+  {
+   "shot": 33,
+   "start": 69.951,
+   "end": 72.351,
+   "duration": 2.4,
+   "speaker": "Narator",
+   "text": "Ikan gabus besar melompat ke udara!",
+   "emotion": "takjub",
+   "voice_start": 70.231,
+   "voice_end": 72.185,
+   "sfx": [
+    "gabus_lompat",
+    "ciprat_besar"
+   ],
+   "words": [
+    {
+     "word": "Ikan",
+     "start": 70.231,
+     "end": 70.491
+    },
+    {
+     "word": "gabus",
+     "start": 70.491,
+     "end": 70.811
+    },
+    {
+     "word": "besar",
+     "start": 70.811,
+     "end": 71.111
+    },
+    {
+     "word": "melompat",
+     "start": 71.111,
+     "end": 71.631
+    },
+    {
+     "word": "ke",
+     "start": 71.631,
+     "end": 71.731
+    },
+    {
+     "word": "udara!",
+     "start": 71.731,
+     "end": 72.051
+    }
+   ]
+  },
+  {
+   "shot": 34,
+   "start": 72.351,
+   "end": 74.238,
+   "duration": 1.887,
+   "speaker": "Rian+Sari",
+   "text": "Hore! Dapat ikan!",
+   "emotion": "sorak",
+   "voice_start": 72.631,
+   "voice_end": 74.098,
+   "sfx": [
+    "sorak_anak"
+   ],
+   "words": [
+    {
+     "word": "Hore!",
+     "start": 72.631,
+     "end": 73.082
+    },
+    {
+     "word": "Dapat",
+     "start": 73.082,
+     "end": 73.647
+    },
+    {
+     "word": "ikan!",
+     "start": 73.647,
+     "end": 74.098
+    }
+   ]
+  },
+  {
+   "shot": 35,
+   "start": 74.238,
+   "end": 76.606,
+   "duration": 2.368,
+   "speaker": "Pak Dullah",
+   "text": "Nah, ini baru ikan!",
+   "emotion": "bangga",
+   "voice_start": 74.518,
+   "voice_end": 76.466,
+   "sfx": [
+    "gabus_gelepar"
+   ],
+   "words": [
+    {
+     "word": "Nah,",
+     "start": 74.518,
+     "end": 74.778
+    },
+    {
+     "word": "ini",
+     "start": 75.298,
+     "end": 75.498
+    },
+    {
+     "word": "baru",
+     "start": 75.498,
+     "end": 75.818
+    },
+    {
+     "word": "ikan!",
+     "start": 75.818,
+     "end": 76.318
+    }
+   ]
+  },
+  {
+   "shot": 36,
+   "start": 76.606,
+   "end": 79.391,
+   "duration": 2.785,
+   "speaker": "Narator",
+   "text": "Gabusnya masuk ember, masih menggelepar.",
+   "emotion": "geli",
+   "voice_start": 76.886,
+   "voice_end": 79.251,
+   "sfx": [
+    "ember_ciprat",
+    "gabus_gelepar"
+   ],
+   "words": [
+    {
+     "word": "Gabusnya",
+     "start": 76.886,
+     "end": 77.346
+    },
+    {
+     "word": "masuk",
+     "start": 77.346,
+     "end": 77.526
+    },
+    {
+     "word": "ember,",
+     "start": 77.526,
+     "end": 77.986
+    },
+    {
+     "word": "masih",
+     "start": 77.986,
+     "end": 78.566
+    },
+    {
+     "word": "menggelepar.",
+     "start": 78.566,
+     "end": 79.086
+    }
+   ]
+  },
+  {
+   "shot": 37,
+   "start": 79.391,
+   "end": 81.991,
+   "duration": 2.6,
+   "speaker": "Narator",
+   "text": "Sandal-sandal itu dicuci sampai bersih.",
+   "emotion": "hangat",
+   "voice_start": 79.671,
+   "voice_end": 81.851,
+   "sfx": [
+    "cuci_ciprat"
+   ],
+   "words": [
+    {
+     "word": "Sandal-sandal",
+     "start": 79.671,
+     "end": 80.464
+    },
+    {
+     "word": "itu",
+     "start": 80.464,
+     "end": 80.662
+    },
+    {
+     "word": "dicuci",
+     "start": 80.662,
+     "end": 81.058
+    },
+    {
+     "word": "sampai",
+     "start": 81.058,
+     "end": 81.455
+    },
+    {
+     "word": "bersih.",
+     "start": 81.455,
+     "end": 81.851
+    }
+   ]
+  },
+  {
+   "shot": 38,
+   "start": 81.991,
+   "end": 84.506,
+   "duration": 2.515,
+   "speaker": "Narator",
+   "text": "Lalu dipajang berderet di pos ronda.",
+   "emotion": "hangat",
+   "voice_start": 82.271,
+   "voice_end": 84.366,
+   "sfx": [
+    "langkah"
+   ],
+   "words": [
+    {
+     "word": "Lalu",
+     "start": 82.271,
+     "end": 82.55
+    },
+    {
+     "word": "dipajang",
+     "start": 82.55,
+     "end": 83.109
+    },
+    {
+     "word": "berderet",
+     "start": 83.109,
+     "end": 83.668
+    },
+    {
+     "word": "di",
+     "start": 83.668,
+     "end": 83.807
+    },
+    {
+     "word": "pos",
+     "start": 83.807,
+     "end": 84.017
+    },
+    {
+     "word": "ronda.",
+     "start": 84.017,
+     "end": 84.366
+    }
+   ]
+  },
+  {
+   "shot": 39,
+   "start": 84.506,
+   "end": 87.106,
+   "duration": 2.6,
+   "speaker": "Pak RT",
+   "text": "Jangan buang sampah ke sungai!",
+   "emotion": "tegas membaca papan",
+   "voice_start": 84.786,
+   "voice_end": 86.826,
+   "sfx": [],
+   "words": [
+    {
+     "word": "Jangan",
+     "start": 84.786,
+     "end": 85.276
+    },
+    {
+     "word": "buang",
+     "start": 85.276,
+     "end": 85.684
+    },
+    {
+     "word": "sampah",
+     "start": 85.684,
+     "end": 86.173
+    },
+    {
+     "word": "ke",
+     "start": 86.173,
+     "end": 86.336
+    },
+    {
+     "word": "sungai!",
+     "start": 86.336,
+     "end": 86.826
+    }
+   ]
+  },
+  {
+   "shot": 40,
+   "start": 87.106,
+   "end": 88.906,
+   "duration": 1.8,
+   "speaker": "Pak RT",
+   "text": "Ingat ya, semuanya!",
+   "emotion": "mengingatkan ramah",
+   "voice_start": 87.386,
+   "voice_end": 88.751,
+   "sfx": [],
+   "words": [
+    {
+     "word": "Ingat",
+     "start": 87.386,
+     "end": 87.686
+    },
+    {
+     "word": "ya,",
+     "start": 87.686,
+     "end": 87.866
+    },
+    {
+     "word": "semuanya!",
+     "start": 88.106,
+     "end": 88.546
+    }
+   ]
+  },
+  {
+   "shot": 41,
+   "start": 88.906,
+   "end": 92.012,
+   "duration": 3.106,
+   "speaker": "Sari",
+   "text": "Senyum! Satu, dua, tiga!",
+   "emotion": "ceria foto",
+   "voice_start": 89.186,
+   "voice_end": 91.872,
+   "sfx": [
+    "flash"
+   ],
+   "words": [
+    {
+     "word": "Senyum!",
+     "start": 89.186,
+     "end": 90.133
+    },
+    {
+     "word": "Satu,",
+     "start": 90.133,
+     "end": 90.766
+    },
+    {
+     "word": "dua,",
+     "start": 90.766,
+     "end": 91.239
+    },
+    {
+     "word": "tiga!",
+     "start": 91.239,
+     "end": 91.872
+    }
+   ]
+  },
+  {
+   "shot": 42,
+   "start": 92.012,
+   "end": 94.629,
+   "duration": 2.617,
+   "speaker": "Narator",
+   "text": "Sungainya jernih, ikannya pun kembali.",
+   "emotion": "lega",
+   "voice_start": 92.292,
+   "voice_end": 94.489,
+   "sfx": [
+    "ikan_lompat_jauh"
+   ],
+   "words": [
+    {
+     "word": "Sungainya",
+     "start": 92.292,
+     "end": 92.91
+    },
+    {
+     "word": "jernih,",
+     "start": 92.91,
+     "end": 93.322
+    },
+    {
+     "word": "ikannya",
+     "start": 93.322,
+     "end": 93.802
+    },
+    {
+     "word": "pun",
+     "start": 93.802,
+     "end": 94.008
+    },
+    {
+     "word": "kembali.",
+     "start": 94.008,
+     "end": 94.489
+    }
+   ]
+  },
+  {
+   "shot": 43,
+   "start": 94.629,
+   "end": 96.361,
+   "duration": 1.732,
+   "speaker": "Rian+Sari",
+   "text": "Dadah, sampai jumpa!",
+   "emotion": "melambai ceria",
+   "voice_start": 94.909,
+   "voice_end": 96.221,
+   "sfx": [
+    "tawa_anak"
+   ],
+   "words": [
+    {
+     "word": "Dadah,",
+     "start": 94.909,
+     "end": 95.318
+    },
+    {
+     "word": "sampai",
+     "start": 95.318,
+     "end": 95.812
+    },
+    {
+     "word": "jumpa!",
+     "start": 95.812,
+     "end": 96.221
+    }
+   ]
+  },
+  {
+   "shot": 44,
+   "start": 96.361,
+   "end": 99.187,
+   "duration": 2.826,
+   "speaker": "Pak Dullah",
+   "text": "Ha ha ha! Akhirnya dapat juga!",
+   "emotion": "tertawa lega",
+   "voice_start": 96.641,
+   "voice_end": 99.047,
+   "sfx": [
+    "tawa_dullah"
+   ],
+   "words": [
+    {
+     "word": "Ha",
+     "start": 96.641,
+     "end": 96.85
+    },
+    {
+     "word": "ha",
+     "start": 96.85,
+     "end": 97.059
+    },
+    {
+     "word": "ha!",
+     "start": 97.059,
+     "end": 97.269
+    },
+    {
+     "word": "Akhirnya",
+     "start": 97.269,
+     "end": 98.106
+    },
+    {
+     "word": "dapat",
+     "start": 98.106,
+     "end": 98.629
+    },
+    {
+     "word": "juga!",
+     "start": 98.629,
+     "end": 99.047
+    }
+   ]
+  },
+  {
+   "shot": 45,
+   "start": 99.187,
+   "end": 102.106,
+   "duration": 2.919,
+   "speaker": "Narator",
+   "text": "Sore itu, sungai desa terasa hidup lagi.",
+   "emotion": "hangat sore",
+   "voice_start": 99.467,
+   "voice_end": 101.966,
+   "sfx": [
+    "ambience"
+   ],
+   "words": [
+    {
+     "word": "Sore",
+     "start": 99.467,
+     "end": 99.707
+    },
+    {
+     "word": "itu,",
+     "start": 99.707,
+     "end": 100.007
+    },
+    {
+     "word": "sungai",
+     "start": 100.387,
+     "end": 100.647
+    },
+    {
+     "word": "desa",
+     "start": 100.647,
+     "end": 101.007
+    },
+    {
+     "word": "terasa",
+     "start": 101.007,
+     "end": 101.247
+    },
+    {
+     "word": "hidup",
+     "start": 101.247,
+     "end": 101.607
+    },
+    {
+     "word": "lagi.",
+     "start": 101.607,
+     "end": 101.807
+    }
+   ]
+  },
+  {
+   "shot": 46,
+   "start": 102.106,
+   "end": 104.706,
+   "duration": 2.6,
+   "speaker": "Narator",
+   "text": "Kalau sungai bersih, ikan pun betah. Setuju?",
+   "emotion": "penutup mengajak",
+   "voice_start": 102.386,
+   "voice_end": 104.517,
+   "sfx": [
+    "ambience_fade"
+   ],
+   "words": [
+    {
+     "word": "Kalau",
+     "start": 102.386,
+     "end": 102.69
+    },
+    {
+     "word": "sungai",
+     "start": 102.69,
+     "end": 103.056
+    },
+    {
+     "word": "bersih,",
+     "start": 103.056,
+     "end": 103.421
+    },
+    {
+     "word": "ikan",
+     "start": 103.421,
+     "end": 103.665
+    },
+    {
+     "word": "pun",
+     "start": 103.665,
+     "end": 103.847
+    },
+    {
+     "word": "betah.",
+     "start": 103.847,
+     "end": 104.152
+    },
+    {
+     "word": "Setuju?",
+     "start": 104.152,
+     "end": 104.517
+    }
+   ]
+  }
+ ]
+}
